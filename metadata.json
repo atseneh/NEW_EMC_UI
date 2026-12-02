@@ -1,0 +1,6 @@
+{
+  "name": "CNET EMC — GSL Item Configuration",
+  "description": "Minimalist enterprise management console interface for CNET EMC GSL-Item configuration and system settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
